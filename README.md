@@ -20,15 +20,3 @@ This repository is dedicated to documenting my daily code, small exercises, conc
 
 ```text
 ├── 01-HTML/
-│   ├── day01-basics-and-tags/
-│   └── day02-tables-and-forms/
-├── 02-CSS/
-│   ├── day03-selectors-and-boxmodel/
-│   ├── day04-flexbox-practice/
-│   └── day05-grid-and-responsive/
-├── 03-JavaScript/
-│   ├── day06-variables-and-loops/
-│   ├── day07-dom-manipulation/
-│   └── day08-async-and-fetch-api/
-├── 04-Mini-Projects/
-└── README.md
